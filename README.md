@@ -1,50 +1,51 @@
-# Welcome to your Expo app 👋
+# Chat Screen — Mobile UI
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+A React Native/Expo chat-screen application. The repository includes a dedicated chat screen, API helper, shared message types and supporting UI assets.
 
-## Get started
+## Features / current application areas
 
-1. Install dependencies
+Chat-screen interface; chat API helper and shared data types; mobile app shell; bundled UI illustrations. Configure the API endpoint and authentication expected by the helper before connecting to a live messaging service.
 
-   ```bash
-   npm install
-   ```
+## Technology stack
 
-2. Start the app
+React Native, Expo, TypeScript.
 
-   ```bash
-   npx expo start
-   ```
+## Getting started
 
-In the output, you'll find options to open the app in a
+### Prerequisites
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+- Node.js 20 or a version compatible with the project dependencies
+- npm
+- Git
+- Expo Go or a compatible Android/iOS simulator.
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
+### Install
 
 ```bash
-npm run reset-project
+git clone https://github.com/Dev-raj3868/Chat-Screen.git
+cd Chat-Screen
+npm install
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+### Run
 
-## Learn more
+```bash
+npx expo start
+```
 
-To learn more about developing your project with Expo, look at the following resources:
+Check the project package manifest and app configuration for the exact commands and dependency versions. For static website demos, open the HTML entry point or use a local static server.
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+## Configuration and security
 
-## Join the community
+- Configure backend/API values locally or through your deployment secret manager.
+- Never commit real credentials, API keys or tokens.
+- Restrict access to student/customer records and validate server-side authorization before production use.
+- Verify third-party integrations with test data before enabling live workflows.
 
-Join our community of developers creating universal apps.
+## License
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+All rights are reserved. See [LICENSE](./LICENSE) for viewing and evaluation restrictions.
+
+## Author
+
+**Dev Raj** · [GitHub](https://github.com/Dev-raj3868)
